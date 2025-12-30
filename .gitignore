@@ -1,0 +1,10 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.streamlit/
+temp_docx/
+# Optional: exclude the index if you plan to re-ingest on the cloud
+# faiss_index/ 

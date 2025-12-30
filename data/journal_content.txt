@@ -1,0 +1,280 @@
+Incident Handler’s Journal
+Assignment 3, Information Security
+Group members: Reem (4828) ,Taif (4724) , Salma Hashim (4606) ( BSSE F23 B )
+Date: October 15, 2025
+Entry #: 1
+Description
+A major data leak in Pakistan in fall 2025 exposed large amounts of citizen information online, showing weak government data controls and oversight. Security experts called the leak a threat to national sovereignty and raised questions about how government systems were accessed. Reports said personal data from government and telecom systems was exposed, suggesting gaps in protection and monitoring. The incident fueled debate on the need for stronger national cyber security and better data governance. It highlighted risks faced by citizens when critical data is not properly secured.
+Tool(s) used 
+Not specified 
+The 5 W's
+Who: Unknown threat actors 
+What: Large-scale personal data leak 
+Where: Pakistan 
+When: Fall 2025 
+Why: Likely due to poor data governance and inadequate security measures
+Additional notes
+1. Implement strong data encryption, regular security audits, and strict access 
+controls. 
+2. Notify affected individuals, work with cybersecurity agencies, and improve 
+national data protection laws.
+Source
+https://themedialine.org/top-stories/big-data-leak-in-pakistan-where-is-thegovernment-control/
+Date: November 5, 2025 
+Entry #: 2
+Description
+In November 2025, cyberattacks disrupted operations at several major airports across Europe. The attacks affected airport IT systems, leading to flight delays and cancellations. Passengers experienced significant inconvenience, and airport authorities were forced to activate emergency procedures. The incident raised concerns about the cybersecurity readiness of critical aviation infrastructure.
+Tool(s) used 
+Not specified 
+The 5 W's
+Who: Unidentified hackers 
+What: Disruption of airport IT systems 
+Where: Europe 
+When: Fall 2025 
+Why: Possibly for sabotage or ransom
+Additional notes
+1. Strengthen network segmentation, deploy intrusion detection systems, and 
+conduct regular penetration testing. 
+2. Activate incident response teams, coordinate with aviation authorities, and restore 
+backups
+Source
+https://www.newsweek.com/flights-cyber-attacks-airports-2132983
+Date: October 22, 2025 
+Entry #: 3
+Description
+In October 2025, Marks & Spencer experienced a ransomware attack that targeted weaknesses in its service desk processes and Active Directory environment. The attackers encrypted internal systems and disrupted business operations. The incident highlighted how identity and access management vulnerabilities can be exploited by ransomware groups. It also emphasized the importance of securing enterprise directory services.
+Tool(s) used 
+Not specified 
+The 5 W's
+Who: Ransomware group 
+What: Ransomware infection and data encryption 
+Where: Marks & Spencer IT infrastructure 
+When: Fall 2025 
+Why: Financial gain via extortion
+Additional notes
+1. Harden Active Directory, implement multi-factor authentication, and train staff on 
+phishing. 
+2. Isolate infected systems, engage cybersecurity experts, and avoid paying ransom if 
+possible.
+Source
+https://specopssoft.com/blog/marks-spencer-ransomware-active-directory/
+Date: October 7, 2025 
+Entry #: 4
+Description
+In October 2025, Western Sydney University was targeted by a phishing campaign that sent fraudulent emails to students and staff. The emails falsely claimed that academic degrees had been revoked, causing confusion and concern. University officials confirmed the messages were malicious and not legitimate. The incident highlighted the growing threat of phishing attacks against educational institutions.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Phishing attackers 
+What: Fraudulent degree revocation emails 
+Where: Western Sydney University 
+When: October 2025 
+Why: To cause reputational damage and panic
+Additional notes
+1. Implement email filtering, conduct user awareness training, and use 
+DMARC/SPF. 
+2. Issue official clarifications, investigate source, and strengthen email security
+Source
+https://www.abc.net.au/news/2025-10-07/nsw-western-sydney-university-data
+breach-emails-degrees-revoked/105861146
+Date: December 10, 2025 
+Entry #: 5
+Description
+In December 2025, a malicious package posing as a WhatsApp API was discovered on the npm registry. Developers who installed the package unknowingly exposed messages, contact data, and login tokens. The malware abused trust in open source ecosystems to collect sensitive information. The incident highlighted risks associated with unverified third party dependencies.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Malicious npm package maintainer 
+What: Malware disguised as WhatsApp API 
+Where: npm registry 
+When: December 2025 
+Why: Data theft and espionage
+Additional notes
+1. Use package signing, vet dependencies, and monitor npm for malicious 
+packages. 
+2. Remove malicious package, alert developers, and update security policies.
+Source
+https://thehackernews.com/2025/12/fake-whatsapp-api-package-on-npm
+steals.html
+Date: December 12, 2025 
+Entry #: 6
+Description
+In December 2025, cybercriminal groups launched multi-stage Android malware campaigns combining droppers, SMS theft, and Remote Access Trojans (RATs). The malware infected devices globally, allowing attackers to steal sensitive information and gain control over phones. Users’ personal data, messages, and financial information were at risk. The operations highlighted the growing sophistication of mobile malware and the need for stronger mobile security practices.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Cybercriminal groups 
+What: Multi-stage Android malware 
+Where: Global 
+When: December 2025 
+Why: Financial theft and device control
+Additional notes
+1. Use official app stores, install mobile security solutions, and update Android OS. 
+2. Notify users, remove malicious apps, and collaborate with Google Play Protect.
+Source
+https://thehackernews.com/2025/12/android-malware-operations-merge.html
+Date: December 5, 2025 
+Entry #: 7
+Description
+In December 2025, Russia-linked hackers targeted Microsoft 365 users through device code phishing attacks. The attackers tricked users into granting access via OAuth, allowing account takeovers. Sensitive emails and documents were at risk, raising concerns about corporate data security. This campaign highlighted the dangers of phishing attacks that bypass traditional login credentials and stressed the importance of multi-factor authentication and vigilant monitoring.
+Tool(s) used 
+Microsoft 365 phishing kits
+The 5 W's
+Who: APT group (likely Russian) 
+What: Phishing for OAuth device codes 
+Where: Microsoft 365 environments 
+When: December 2025 
+Why: Espionage and data access
+Additional notes
+1. Enforce conditional access policies, monitor sign-in logs, and educate users on 
+OAuth risks. 
+2. Revoke compromised tokens, audit OAuth apps, and enable MFA
+Source
+https://thehackernews.com/2025/12/russia-linked-hackers-use-microsoft-365.html
+Date: November 18, 2025 
+Entry #: 8
+Description
+In November 2025, the University of Pennsylvania experienced two separate data breaches that exposed sensitive information and compromised email accounts. Hackers gained unauthorized access to internal systems, putting personal and institutional data at risk. The breaches disrupted normal operations and increased the potential for phishing and identity misuse. These incidents highlighted vulnerabilities in access control and the importance of strong cybersecurity practices in higher education institutions.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Hackers 
+What: Data breach and email compromise 
+Where: University of Pennsylvania 
+When: November 2025 
+Why: Data theft and disruption
+Additional notes
+1. Segment networks, encrypt sensitive data, and implement strong access 
+controls. 
+2. Notify affected parties, conduct forensic analysis, and improve security posture.
+Source
+https://www.thedp.com/article/2025/12/penn-cybersecurity-breach-oracle
+business-hack
+Date: October 30, 2025 
+Entry #: 9
+Description
+In October 2025, Nikkei experienced a data breach when a malicious Slack app was exploited, exposing sensitive information of over 17,000 users. The attackers gained unauthorized access to internal communication data, putting personal and corporate information at risk. The incident highlighted vulnerabilities in third-party integrations and employee awareness. It also emphasized the importance of monitoring app permissions and securing collaboration platforms
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Hackers 
+What: Slack app compromise 
+Where: Nikkei 
+When: Fall 2025 
+Why: Data exfiltration
+Additional notes
+1. Restrict third-party app permissions, monitor Slack integrations, and train 
+employees. 
+2. Disable compromised apps, notify users, and audit all integrated apps.
+Source
+https://www.csoonline.com/article/4086100/nikkeis-slack-breach-leaks-sensitive-data-from-more-than-17000-users.html
+Date: November 17, 2025 
+Entry #: 10
+Description
+In November 2025, a Washington Post employee data breach exposed payroll information of nearly 10,000 staff members through vulnerabilities in Oracle E-Business Suite. Attackers gained unauthorized access to sensitive financial and personal data, creating risks of identity theft and fraud. The incident disrupted trust in the organization and highlighted weaknesses in enterprise resource system security. It emphasized the need for strong access controls, encryption, and timely patching of critical software systems.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Cyber attackers 
+What: Payroll data theft 
+Where: Washington Post (Oracle EBS) 
+When: November 2025 
+Why: Financial gain and reputational damage
+Additional notes
+1. Patch Oracle EBS vulnerabilities, encrypt payroll data, and limit access. 
+2. Offer identity protection, investigate breach vector, and strengthen Oracle 
+security
+Source
+https://www.cybersecurity-insiders.com/employee-of-washington-post-takes
+legal-path-over-oracle-ebs-data-breach/
+Date:September 28, 2025 
+Entry #: 11
+Description
+In September 2025, Romanian Waters confirmed a cyberattack targeting its systems, though critical water operations were not affected. The attackers attempted to compromise the utility’s IT infrastructure, potentially for espionage or to test vulnerabilities in critical infrastructure. The incident highlighted the risks faced by essential service providers and the importance of securing operational technology networks. It emphasized the need for strong segmentation between IT and OT systems and ongoing monitoring for threats
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Unknown attackers 
+What: Cyberattack on water utility 
+Where: Romania 
+When: Fall 2025 
+Why: Possibly espionage or test of critical infrastructure
+Additional notes
+1. Implement air-gapped systems for critical operations, use OT security solutions. 
+2. Isolate IT and OT networks, conduct impact analysis, and report to authorities.
+Source
+https://securityaffairs.com/186010/cyber-crime/romanian-waters-confirms-cyberattack-critical-water-operations-unaffected.html
+Date: November 25, 2025 
+Entry #: 12
+Description
+In November 2025, attackers abused WhatsApp’s device linking feature to hijack user accounts around the world. By tricking victims into approving new linked devices, hijackers gained control of accounts without needing passwords. This allowed them to intercept messages or impersonate users. The incident highlighted how account features can be misused when security controls are weak. It showed the need for better user awareness and stronger verification safeguards.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Account hijackers 
+What: Abuse of WhatsApp's device linking 
+Where: Global 
+When: Fall 2025 
+Why: Unauthorized account access
+Additional notes
+1. Enable two-step verification, monitor linked devices, and educate users. 
+2. Notify WhatsApp, unlink suspicious devices, and update app.
+Source
+https://www.bleepingcomputer.com/news/security/whatsapp-device-linking
+abused-in-account-hijacking-attacks/
+Date: November 21, 2025 
+Entry #: 13
+Description
+In November 2025, Salesforce reported unusual activity involving thirdparty applications published by Gainsight that may have exposed customer data stored in Salesforce environments. The company said it revoked active access and refresh tokens to contain the issue and was investigating the scope of the possible exposure. Salesforce clarified that the platform itself was not believed to be directly vulnerable, pointing to risks from connected apps. This incident highlighted the growing threat from supplychain attacks and thirdparty integrations in cloud environments.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Unknown 
+What: Potential data exposure 
+Where: Salesforce cloud 
+When: November 2025 
+Why: Security misconfiguration or breach
+Additional notes
+1. Implement strict cloud security policies, regular audits, and data loss prevention 
+tools. 
+2. Investigate exposure, notify customers, and enhance cloud security controls.
+Source
+https://www.reuters.com/technology/salesforce-says-customer-data-possibly
+exposed-following-incident-2025-11-21/
+Date: October 12, 2025 
+Entry #: 14
+Description
+In October 2025, Cox Enterprises disclosed that it had been the victim of a data breach involving Oracle systems, though the attackers were not publicly identified. The breach potentially exposed sensitive corporate and customer data, raising concerns about data protection and thirdparty software security. Cox confirmed it was investigating the incident and working with partners to contain the impact. This case highlighted risks tied to enterprise resource platforms and the importance of patching and monitoring critical business systems
+Tool(s) used 
+Not specified
+The 5 W's
+Who: Unnamed attackers 
+What: Oracle data breach 
+Where: Cox Enterprises 
+When: Fall 2025 
+Why: Data theft
+Additional notes
+1. Apply Oracle security patches, segment sensitive databases, use strong 
+authentication. 
+2. Conduct forensics, notify regulators, and improve third-party risk management.
+Source
+https://www.techradar.com/pro/security/cox-reveals-it-was-hit-by-oracle-data
+breach-but-it-wont-name-who-carried-out-the-attack
+Date: November 15, 2025 
+Entry #: 15
+Description
+In November 2025, Anthropic AI disclosed attempts by hostile actors to engage in AI espionage against its models and infrastructure. The attackers tried to steal proprietary model information and disrupt operations, threatening the company’s intellectual property. Anthropic said it had detected and disrupted these activities through internal security measures. The incident highlighted growing threats to AI research and the need for strong defenses around AI systems.
+Tool(s) used 
+Not specified
+The 5 W's
+Who: AI espionage actors 
+What: Attempted model theft and sabotage 
+Where: Anthropic AI infrastructure 
+When: November 2025 
+Why: Intellectual property theft
+Additional notes
+1. Use model watermarking, monitor API usage, and implement strict access 
+controls. 
+2. Block malicious actors, enhance detection systems, and share threat intel.
+Source
+https://www.anthropic.com/news/disrupting-AI-espionage
