@@ -18,23 +18,31 @@ def load_documents(data_dir):
     documents = []
     for file in os.listdir(data_dir):
         file_path = os.path.join(data_dir, file)
+        ext = file.split('.')[-1].lower()
+        
         if file.endswith('.pdf'):
             loader = PyPDFLoader(file_path)
-            documents.extend(loader.load())
+            new_docs = loader.load()
         elif file.endswith('.docx'):
-            # Using TextLoader for the text version we already extracted if needed, 
-            # or Unstructured for raw docx. Since we have journal_content.txt, we priorize it.
             loader = UnstructuredWordDocumentLoader(file_path)
-            documents.extend(loader.load())
+            new_docs = loader.load()
         elif file.endswith('.txt'):
             loader = TextLoader(file_path, encoding='utf-8')
-            documents.extend(loader.load())
+            new_docs = loader.load()
         elif file.endswith('.csv'):
             loader = CSVLoader(file_path)
-            documents.extend(loader.load())
+            new_docs = loader.load()
         elif file.endswith('.xlsx') or file.endswith('.xls'):
             loader = UnstructuredExcelLoader(file_path)
-            documents.extend(loader.load())
+            new_docs = loader.load()
+        else:
+            continue
+            
+        # Add file_type to metadata for filtering bonus
+        for doc in new_docs:
+            doc.metadata["file_type"] = ext
+            doc.metadata["source_file"] = file
+        documents.extend(new_docs)
     return documents
 
 def create_vector_store(data_dir, index_path="faiss_index"):

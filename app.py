@@ -161,6 +161,19 @@ with st.sidebar:
         status_html += 'AI Engine: <span class="status-warning">KEYS NEEDED</span></div>'
         
     st.markdown(status_html, unsafe_allow_html=True)
+
+    # Metadata Filtering Bonus
+    if index_exists:
+        st.markdown("---")
+        st.markdown("### 🔍 Knowledge Filters")
+        selected_file_types = st.multiselect(
+            "Filter by File Type",
+            options=["pdf", "docx", "txt", "csv", "xlsx"],
+            default=["pdf", "docx", "txt", "csv", "xlsx"],
+            help="Bonus Feature: Search only in specific document formats (e.g., Attendance in Excel)."
+        )
+    else:
+        selected_file_types = []
     
     st.markdown("---")
     st.markdown("### � Model Diagnostics")
@@ -226,12 +239,20 @@ if vector_store and "GOOGLE_API_KEY" in os.environ:
     """
     PROMPT = PromptTemplate(template=prompt_template, input_variables=["context", "question"])
     
+    # Setup Retriever with Metadata Filtering
+    search_kwargs = {"k": 5}
+    if selected_file_types:
+        search_kwargs["filter"] = {"file_type": selected_file_types}
+        
     qa_chain = RetrievalQA.from_chain_type(
         llm=llm,
         chain_type="stuff",
-        retriever=vector_store.as_retriever(search_kwargs={"k": 5}),
+        retriever=vector_store.as_retriever(search_kwargs=search_kwargs),
         chain_type_kwargs={"prompt": PROMPT}
     )
+    
+    if st.sidebar.checkbox("Show Debug: Applied Filters", value=False):
+        st.sidebar.json(search_kwargs)
 
     # Chat Interface
     chat_container = st.container()
